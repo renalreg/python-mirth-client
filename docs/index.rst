@@ -1,18 +1,15 @@
 Python Mirth Client
-===============================================
+===================
 
-.. automodule:: mirth_client
-   :members:
-
-.. automodule:: mirth_client.channels
-   :members:
+Python interface for interacting with the Mirth Connect API.
 
 .. toctree::
    :maxdepth: 2
-   :caption: Contents:
+   :caption: API Reference:
 
+   api
+   channels
    models
-
 
 Indices and tables
 ==================
