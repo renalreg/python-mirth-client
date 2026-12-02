@@ -11,6 +11,7 @@ Python Mirth Client
    :maxdepth: 2
    :caption: Contents:
 
+   models
 
 
 Indices and tables
