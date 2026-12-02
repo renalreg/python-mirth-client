@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.1.1](https://github.com/renalreg/python-mirth-client/compare/v5.1.0...v5.1.1) (2026-12-02)
+
+
+### Documentation
+
+* update docs, include models ([#92](https://github.com/renalreg/python-mirth-client/issues/92)) ([e71715e](https://github.com/renalreg/python-mirth-client/commit/e71715e1bbb9bbc62709585668e6fc57f0f6197d))
+
 ## [5.1.0](https://github.com/renalreg/python-mirth-client/compare/v5.0.0...v5.1.0) (2026-11-25)
 
 
